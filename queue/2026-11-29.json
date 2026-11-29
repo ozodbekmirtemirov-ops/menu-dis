@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-29_ep10.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-29_ep10_cover.jpg",
+   "caption": "ФИНАЛ: что было в конверте?! 😳\nFINAL: konvertda nima bor edi?! 😳\n\nСерия 10, воскресенье. В конверте — ТЗ моего друга: приложение для футбольной команды двора (расписание игр, состав, сборы). Беру — мой первый заказ от друга! Все загадки недели разгаданы: «Среда, 15:00» ставил ноутбук, «Не бойся» — друг, код сопернику прислал директор. В понедельник я проспал, а в воскресенье — всё с галочкой. Спасибо, что были с нами всю неделю ❤️\nDo‘stimning orzusi — hovli futbol jamoasi uchun ilova. Barcha sirlar ochildi!\n\nХотите своё приложение? Пришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#myweek #сериал #maktab #toshkent #exclusiveapps",
+   "first_comment": "Сериал закончился. Какой сериал снять дальше — про школу, про бизнес или про деньги? Пишите 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_7.jpg"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-29_sunday_plan.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-29_sunday_plan_cover.jpg",
+   "caption": "Воскресенье, 21:00. Завтра понедельник — а что сдавать?! 😳\nYakshanba, 21:00. Ertaga dushanba — nima topshirish kerak?! 😳\n\nАлгебра, реферат, кружок, контрольная — всё в голове и всё вперемешку. В My Week вся неделя по дням за 40 секунд, а напоминания приходят сами: в понедельник в 7:30 ты уже знаешь, что взять в школу.\nMy Week — butun hafta kunlar bo‘yicha 40 soniyada, eslatmalar o‘zi keladi.\n\nОтправь однокласснику, который в понедельник всё забудет 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#maktab #toshkent #myweek #школа #ilova",
+   "first_comment": "Что у тебя самое страшное на этой неделе: контрольная, реферат или домашка? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-29_5.jpg"
+  }
+ ]
+}
