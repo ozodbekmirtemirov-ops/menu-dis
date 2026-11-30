@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-30_weird_orders.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-30_weird_orders_cover.jpg",
+   "caption": "Нам прислали ЭТО в директ 😳\nBizga direktga MANA BUNI yuborishdi 😳\n\nЗаказ №1: «приложение, которое делает домашку за меня». Ноутбук сказал «нет» — но напомнит про неё в 17:00. Заказ №2: запись в барбершоп на Чиланзаре без звонков — время, мастер, оплата через Click. Вот это берём!\nUy vazifasini qiladigan ilova — yo‘q. Barbershopga onlayn yozilish — olamiz!\n\nОтправь другу с самой странной идеей приложения 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #biznes #приложение #exclusiveapps",
+   "first_comment": "А какое самое странное приложение заказали бы вы? Пишите — лучшее разберём в рилсе 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_teaser_iphone.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-30_iphone_capital.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-11-30_iphone_capital_cover.jpg",
+   "caption": "Купил iPhone в рассрочку за 15 млн. Через год он стоит… сколько?! 😳\niPhone’ni 15 mln ga muddatli to‘lovga oldim. Bir yildan keyin u qancha turadi?! 😳\n\nА) 12 млн, Б) 10 млн или В) 8 млн? Техника за год дешевеет почти вдвое, а золото растёт. В My Capital всё твоё — телефон, золото, доллары, ноутбук — на одном экране в сумах, и ИИ-советчик подскажет, что выгоднее.\nMy Capital — hamma narsang bitta ekranda, so‘mda: nima arzonlashadi, nima qimmatlashadi.\n\nОтправь другу, который берёт iPhone в рассрочку 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mycapital #деньги #pul #ilova",
+   "first_comment": "Твой вариант: А, Б или В? Пиши букву 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-11-30_5.jpg"
+  }
+ ]
+}
