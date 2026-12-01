@@ -14,16 +14,42 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-01_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-01_tz_to_app.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-01_tz_to_app_cover.jpg",
+   "caption": "Нам прислали ТЗ из 5 строчек. Вот что из него получилось 😳\nBizga 5 qatorlik TZ yuborishdi. Mana undan nima chiqdi 😳\n\nРепетитор английского в Юнусабаде: ученики, расписание, домашка, оплата, напоминания. Дизайн экранов → код → тесты → правки — и готово: ученики записываются сами, оплата через Click.\nTZ → dizayn → kod → test → tuzatishlar → tayyor ilova.\n\nОтправь другу-репетитору, который ведёт учеников в блокноте 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #репетитор #biznes #приложение",
+   "first_comment": "А что было бы в ВАШЕМ ТЗ? Напишите 1 строчку — разберём 👇",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-01_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-01_teaser_phones.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-01_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-01_school_phones.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-01_school_phones_cover.jpg",
+   "caption": "Учитель сам сказал: «Достаньте телефоны!» 😳\nO‘qituvchining o‘zi aytdi: «Telefonlarni chiqaringlar!» 😳\n\nНа доске QR-код — весь класс сканирует и попадает в игру My School: вопросы на время, рейтинг класса, стараются даже задние парты. Результаты класса видят завуч и директор в своей админке.\nMy School — QR orqali dars o‘yinga aylanadi, hamma harakat qiladi.\n\nОтправь учителю, который отбирает телефоны 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#maktab #toshkent #школа #учитель #ilova",
+   "first_comment": "А у вас на уроках телефоны отбирают? Да / нет 👇",
+   "trial": false
   },
   {
    "id": "s6",
