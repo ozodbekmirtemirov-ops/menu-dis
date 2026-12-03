@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_calls.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_calls_cover.jpg",
+   "caption": "Клиент звонил 3 раза — и ушёл к соседу?! 😳\nMijoz 3 marta qo‘ng‘iroq qildi — va qo‘shniga ketdi?! 😳\n\nТоп-3 бизнеса в Ташкенте, которые теряют клиентов из-за звонков: №3 автосервис — онлайн-запись и напоминание «пора менять масло»; №2 стоматология — свободное время видно сразу; №1 автошкола — расписание вождения и оплата через Click.\nMijoz qo‘ng‘iroqsiz yozilsin — ilova buni qiladi.\n\nОтправь другу, у которого свой бизнес и вечно занят телефон 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #biznes #ilova #бизнес #приложение",
+   "first_comment": "Какому бизнесу в вашем районе нужно приложение больше всего? Пишите 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_teaser_toy.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_toy.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_toy_cover.jpg",
+   "caption": "Мне 13 — а мама уже копит на мой той?! 😳\nMenga 13 yosh — onam esa allaqachon to‘yimga yig‘yapti?! 😳\n\nЗолото, доллары, депозит, участок в Кибрае — всё в разных местах, и сколько всего, никто не знает. В My Capital весь капитал семьи на одном экране, итог сразу в сумах: что выросло, что принесло проценты, а ИИ-советчик подскажет, что выгоднее.\nMy Capital — oilaning butun jamg‘armasi bitta ekranda, so‘mda.\n\nОтправь маме, которая уже копит на твой той 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mycapital #oila #деньги #ilova",
+   "first_comment": "А на что копит ваша мама? Пишите 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-03_5.jpg"
+  }
+ ]
+}
