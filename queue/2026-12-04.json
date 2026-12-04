@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-04_site.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-04_site_cover.jpg",
+   "caption": "Сайт или приложение?! Нам задают этот вопрос каждый день 😳\nSayt yoki ilova?! Bu savolni bizga har kuni berishadi 😳\n\nСайт — когда клиент заходит один раз: цены, адрес, контакты. Приложение — когда он возвращается: запись, бонусы, оплата через Click, напоминания. Не знаете, что нужно именно вам? Пришлите ТЗ — подскажем.\nMijoz bir marta kirsa — sayt, qaytib kelsa — ilova.\n\nОтправь другу, который уже год выбирает: сайт или приложение 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #biznes #ilova #бизнес #приложение",
+   "first_comment": "А вам что нужнее — сайт или приложение? И для какого бизнеса? 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_teaser_friday.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-04_friday.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-04_friday_cover.jpg",
+   "caption": "Пятница, 6-й урок — а класс просит ЕЩЁ?! 😳\nJuma, 6-dars — sinf esa yana so‘rayapti?! 😳\n\nУчитель включает My School, класс сканирует QR-код на доске — и урок превращается в игру: вопросы на время, рейтинг класса, все кричат «Ещё раунд!». Итоги класса видят завуч и директор в своей админке.\nMy School — QR orqali dars o‘yinga aylanadi, hamma harakat qiladi.\n\nОтправь учителю, у которого в пятницу 6-й урок 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#maktab #toshkent #школа #учитель #ilova",
+   "first_comment": "А какой урок у вас самый скучный? Пишите — сделаем из него игру 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-04_5.jpg"
+  }
+ ]
+}
