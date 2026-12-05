@@ -14,16 +14,48 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-05_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-05_tiny_fix.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-05_tiny_fix_cover.jpg",
+   "caption": "«Одна маленькая правка» — в 23:59?! 😳\n«Bitta kichkina tuzatish» — soat 23:59 da?! 😳\n\nКнопку побольше, цвет другой… и добавить магазин. Кнопка и цвет — это правки. Магазин — уже новая функция. Поэтому мы начинаем с ТЗ: всё, что входит в приложение, видно заранее, и правки идут по ТЗ — без сюрпризов ни для вас, ни для нас.\nAvval TZ — keyin tuzatishlar ham kutilmagan bo‘lmaydi.\n\nОтправь другу, которому «одну маленькую правку» присылают в полночь 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #biznes #фриланс #приложение",
+   "first_comment": "А какую «маленькую правку» присылали вам? Пишите самую смешную 👇",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-05_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-05_teaser_newyear.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-05_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-05_newyear.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-05_newyear_cover.jpg",
+   "caption": "До Нового года 26 дней — а у тебя ничего не готово?! 😳\nYangi yilgacha 26 kun qoldi — sende esa hech narsa tayyor emasmi?! 😳\n\nПодарок маме, ёлка, концерт в школе, поздравить учителя — всё в голове и всё на 31-е. В My Week раскидываешь дела по дням за минуту, а напоминания приходят заранее. 31 декабря ты просто празднуешь.\nMy Week — ishlar kunlar bo‘yicha, eslatmalar oldindan keladi.\n\nОтправь другу, который всё покупает 31 декабря 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #yangiyil #новыйгод #myweek #ilova",
+   "first_comment": "Что вы всегда откладываете на 31 декабря? Подарки, ёлку или уборку? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-05_6.jpg"
   },
   {
    "id": "s5",
