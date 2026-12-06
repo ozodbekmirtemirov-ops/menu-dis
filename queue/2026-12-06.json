@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-06_debt.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-06_debt_cover.jpg",
+   "caption": "Магазин у дома — а долги до сих пор в тетрадке?! 😳\nUy yonidagi do‘kon — qarzlar hali ham daftarda?! 😳\n\n200 страниц: кто взял, сколько, когда — уже не найти. В приложении долг записывается в один клик: клиент, сумма, дата. Через неделю клиенту приходит напоминание, а итог всех долгов виден сразу в сумах.\nQarz daftar — ilovada: mijoz, summa, sana bir bosishda, eslatma o‘zi keladi.\n\nОтправь другу, у которого магазин у дома и тетрадка долгов 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #biznes #dokon #магазин #ilova",
+   "first_comment": "А у вас в магазине у дома тоже пишут долги в тетрадку? Да / нет 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_teaser_toy2.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_toy.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-03_toy_cover.jpg",
+   "caption": "Мне 13 — а мама уже копит на мой той?! 😳\nMenga 13 yosh — onam esa allaqachon to‘yimga yig‘yapti?! 😳\n\nЗолото, доллары, депозит, участок в Кибрае — всё в разных местах, и сколько всего, никто не знает. В My Capital весь капитал семьи на одном экране, итог сразу в сумах: что выросло, что принесло проценты, а ИИ-советчик подскажет, что выгоднее.\nMy Capital — oilaning butun jamg‘armasi bitta ekranda, so‘mda.\n\nОтправь маме, которая уже копит на твой той 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mycapital #oila #деньги #ilova",
+   "first_comment": "А на что копит ваша мама? Пишите 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-06_5.jpg"
+  }
+ ]
+}
