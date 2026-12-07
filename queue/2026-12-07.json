@@ -14,10 +14,26 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-07_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-07_myths.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-07_myths_cover.jpg",
+   "caption": "Приложение — это только для больших компаний?! 😳\nIlova — faqat katta kompaniyalar uchunmi?! 😳\n\nМиф №1: приложение нужно только корпорациям. На деле репетитору, барбершопу и магазину у дома оно нужно больше всех: запись, оплата, напоминания. Миф №2: «я же не умею программировать». И не надо — опишите идею в ТЗ, код напишем мы.\nG‘oyangizni TZ’da yozing — kodni biz yozamiz.\n\nОтправь другу, который думает, что приложение — это не для него 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #biznes #ilova #бизнес #приложение",
+   "first_comment": "А какой миф про приложения слышали вы? 👇",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-07_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-07_teaser_lepeshka.mp4"
   },
   {
    "id": "s4",
@@ -34,6 +50,22 @@
    "caption": "Проснулся через 1000 лет — в 2026 году! 😳\n1000 yil uxlab, 2026-yilda uyg‘ondi! 😳\n\nСериал «Вклад на 1000 лет», серия 2. Озодбек просыпается в 2026-м, гуляет по Ташкенту и вспоминает про свой вклад.\nDavomi ertaga 19:00 da!\n\nСерия 3 — завтра в 19:00 👇\nПодпишись, чтобы не пропустить.\n\nПриложение под ваш заказ — пришлите ТЗ, сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #сериал #деньги #ilova #biznes",
    "first_comment": "Как думаете, сколько ему выдадут в банке? 👇",
    "trial": false
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-07_lepeshka.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-07_lepeshka_cover.jpg",
+   "caption": "Мама: «Купи лепёшку!» — а я опять забыл?! 😳\nOnam: «Non olib kel!» — men yana esimdan chiqardimmi?! 😳\n\nТретий раз за неделю. Утром помнишь, а в 18:30 — уже нет. В My Week ставишь задачу на время «по дороге домой», напоминание приходит вовремя — и лепёшки ещё горячие.\nMy Week — kerakli vaqtda eslatma, non ham issiq-issiq.\n\nОтправь брату, который всегда забывает лепёшку 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #myweek #oila #семья #ilova",
+   "first_comment": "Что вы чаще всего забываете купить по дороге домой? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-07_6.jpg"
   },
   {
    "id": "s5",
