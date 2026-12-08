@@ -2,6 +2,46 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-08_babushka.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-08_babushka_cover.jpg",
+   "caption": "Бабушка спросила: «Внучок, а ты кем работаешь?!» 😳\nBuvim so‘radi: «Nevaram, sen kim bo‘lib ishlaysan?!» 😳\n\n«Делаю приложения». — «Это как Телеграм?» Ну… почти. Объяснил на примере: раньше час дозваниваться в поликлинику, а в приложении запись к врачу — в один клик. Теперь бабушка рассказывает всем соседкам.\nIlova — bu bir bosishda shifokorga yozilish, navbat va qo‘ng‘iroqlarsiz.\n\nОтправь другу, который не может объяснить бабушке, кем работает 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #it #семья #приложение",
+   "first_comment": "А как вы объясняете родным, кем работаете? 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_teaser_quarter.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_4.jpg"
+  },
+  {
    "id": "s1000",
    "time": "19:00",
    "kind": "reel",
@@ -10,6 +50,28 @@
    "caption": "$1000 за 1000 лет = $67 миллиардов?! 😳\n$1000 — 1000 yilda $67 milliard?! 😳\n\nФинал 1 сезона: банк считает проценты за 1000 лет, забирает комиссию 2 млрд — и выдаёт 67 млрд. А Озодбек… кладёт всё обратно.\n1-mavsum finali!\n\n2 сезон — завтра в 19:00 👇\nПодпишись, чтобы не пропустить.\n\nПриложение под ваш заказ — пришлите ТЗ, сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #сериал #деньги #ilova #biznes",
    "first_comment": "А вы бы забрали деньги или вложили снова? 👇",
    "trial": false
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-08_school_quarter.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-08_school_quarter_cover.jpg",
+   "caption": "Повторение перед четвертной — а класс НЕ спит?! 😳\nChorak nazorati oldidan takrorlash — sinf esa uxlamayapti?! 😳\n\nУчитель включает My School, класс сканирует QR-код на доске — и все темы четверти превращаются в игру: вопросы на время, рейтинг класса, стараются даже задние парты. Итоги класса видят завуч и директор в своей админке.\nMy School — QR orqali takrorlash darsi o‘yinga aylanadi, hamma harakat qiladi.\n\nОтправь учителю, у которого скоро четвертная 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#maktab #toshkent #школа #учитель #ilova",
+   "first_comment": "Какой предмет вы бы превратили в игру первым? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-08_5.jpg"
   }
  ]
 }
