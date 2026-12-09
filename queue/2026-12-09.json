@@ -2,6 +2,46 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-09_screen_time.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-09_screen_time_cover.jpg",
+   "caption": "Мама: «6 часов в телефоне?! Опять игры?» 😳\nOnam: «6 soat telefonda?! Yana o‘yinmi?» 😳\n\nЭкранное время 6 ч 12 мин. Только 4 часа из них — код приложения для клиента, час — домашка и всего час — игры. А вечером мама сама спросила: «Сынок, а мне приложение сделаешь?»\n6 soatdan 4 soati — mijoz uchun ilova kodi.\n\nОтправь маме, которая думает, что ты просто сидишь в телефоне 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #oila #семья #it #ilova",
+   "first_comment": "Сколько у тебя экранного времени сегодня? Честно 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_teaser_jacket.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_4.jpg"
+  },
+  {
    "id": "s1000",
    "time": "19:00",
    "kind": "reel",
@@ -10,6 +50,28 @@
    "caption": "Вложил $67 миллиардов ещё на 1000 лет 😳\n$67 milliardni yana 1000 yilga qo‘ydi 😳\n\nСезон 2, серия 1. Капсула сна 2.0 с Wi-Fi, будильник на 3026 год — и 67 миллиардов в банке.\n2-mavsum boshlandi!\n\nСерия 2 — завтра в 19:00 👇\nПодпишись, чтобы не пропустить.\n\nПриложение под ваш заказ — пришлите ТЗ, сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #сериал #деньги #ilova #biznes",
    "first_comment": "Что будет с деньгами через 1000 лет? Ваши версии 👇",
    "trial": false
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-09_jacket_money.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-09_jacket_money_cover.jpg",
+   "caption": "Нашёл $100 в старой куртке?! 😳\nEski kurtkamdan $100 topib oldim?! 😳\n\nА дома ещё деньги в книге, в шкафу и мамино золото — сколько всего, не знает никто. В My Capital доллары, золото, карта и наличные на одном экране, итог сразу в сумах, а ИИ-советчик подскажет, где деньгам лучше, чем в куртке.\nMy Capital — hamma pulingiz bitta ekranda, so‘mda.\n\nОтправь другу, у которого деньги в каждой куртке 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mycapital #деньги #pul #ilova",
+   "first_comment": "А ты где находил забытые деньги? Куртка, книга, карман джинсов? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-09_5.jpg"
   }
  ]
 }
