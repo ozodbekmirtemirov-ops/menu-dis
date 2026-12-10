@@ -2,6 +2,30 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-10_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-10_1.jpg"
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-10_3.jpg"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-10_4.jpg"
+  },
+  {
    "id": "s1000",
    "time": "19:00",
    "kind": "reel",
@@ -10,6 +34,12 @@
    "caption": "Проснулся в 3026 году — а там… 😳\n3026-yilda uyg‘ondi — u yerda esa… 😳\n\nСезон 2, серия 2. Роботы, летающие машины, Ташкент в облаках — и никто не платит деньгами. Озодбек бежит в банк.\nDavomi ertaga 19:00 da!\n\nСерия 3 — завтра в 19:00 👇\nПодпишись, чтобы не пропустить.\n\nПриложение под ваш заказ — пришлите ТЗ, сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #сериал #деньги #ilova #biznes",
    "first_comment": "Как думаете, что стало с его миллиардами? 👇",
    "trial": false
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-10_5.jpg"
   }
  ]
 }
