@@ -2,6 +2,46 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-11_lift.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-11_lift_cover.jpg",
+   "caption": "Девятый этаж — а лифт опять сломался?! 😳\nTo‘qqizinchi qavat — lift yana buzildimi?! 😳\n\nТретий раз за неделю. А заявку никто не подал: в чате дома все думают, что это сделал кто-то другой. В приложении для дома заявка мастеру с фото — в один клик, видно, кто её принял и когда придёт. А объявления — отдельно, без спама.\nUy uchun ilova: ustaga ariza rasm bilan bir bosishda, e’lonlar — spamsiz.\n\nОтправь соседу, который каждый раз пишет «лифт опять не работает» 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #uy #дом #biznes #ilova",
+   "first_comment": "Сколько раз в месяц у вас ломается лифт? 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_teaser_collect.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_4.jpg"
+  },
+  {
    "id": "s1000",
    "time": "19:00",
    "kind": "reel",
@@ -10,6 +50,28 @@
    "caption": "$67 миллиардов = одна чашка чая?! 😳\n$67 milliard = bir piyola choy?! 😳\n\nФинал 2 сезона. В 3026 году доллары отменили, всё считают в хронах — и 67 миллиардов превратились в 3 хрона.\n2-mavsum finali!\n\nМораль: деньги меняются, а хорошие идеи — нет 👇\nПодпишись, чтобы не пропустить.\n\nПриложение под ваш заказ — пришлите ТЗ, сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #сериал #деньги #ilova #biznes",
    "first_comment": "На что бы вы потратили 3 хрона? 👇",
    "trial": false
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-11_class_collect.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-11_class_collect_cover.jpg",
+   "caption": "Скидываемся учителю на Новый год — а кто сдал?! 😳\nO‘qituvchiga Yangi yil sovg‘asiga yig‘yapmiz — kim topshirdi?! 😳\n\nВ чате класса 200 сообщений: «я сдал», «а кому?» и три разные суммы. В приложении для сбора — список класса, оплата через Click и сразу видно, кто сдал. 28 из 30 — двоим напоминание уже ушло. Такое приложение можно заказать у нас по ТЗ.\nSinf ro‘yxati, Click orqali to‘lov — kim topshirgani darhol ko‘rinadi.\n\nОтправь тому, кто каждый год собирает деньги в чате класса 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #maktab #yangiyil #школа #ilova",
+   "first_comment": "А у вас в классе кто собирает деньги — мама-активистка или староста? 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-11_5.jpg"
   }
  ]
 }
