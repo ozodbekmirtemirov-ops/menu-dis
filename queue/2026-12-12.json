@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-12_carwash.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-12_carwash_cover.jpg",
+   "caption": "Суббота — а на мойке очередь на 2 часа?! 😳\nShanba — moykada esa 2 soatlik navbat?! 😳\n\n12 машин впереди, а мойщик: «может, к обеду». В приложении для автомойки выбираешь свободное время, платишь через Click — и приезжаешь к своей минуте. За 15 минут приходит напоминание, очереди у дороги больше нет.\nAvtomoyka ilovasi: vaqtni tanlaysiz, Click orqali to‘laysiz — o‘z vaqtingizda kelasiz.\n\nОтправь другу, у которого автомойка, а очередь — до самой дороги 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #avtomoyka #biznes #автомойка #ilova",
+   "first_comment": "Сколько вы максимум стояли в очереди на мойке? Пишите в комментариях 👇 / Moykada eng ko‘p qancha kutgansiz?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_teaser_dollar.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-12_dollar.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-12_dollar_cover.jpg",
+   "caption": "Доллар опять вырос — а сколько у нас денег в сумах?! 😳\nDollar yana oshdi — bizda so‘mda qancha pul bor?! 😳\n\nДоллары в шкафу, сумы на Humo, мамино золото — считать до вечера. В My Capital всё на одном экране, итог сразу в сумах. Курс обновляется сам, итог пересчитывается за секунду, и видно, что выросло, а что нет.\nMy Capital — hamma pulingiz bitta ekranda, kurs o‘zi yangilanadi.\n\nОтправь другу, который каждое утро проверяет курс доллара 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mycapital #dollar #деньги #ilova",
+   "first_comment": "А где у вас дома хранятся деньги: в шкафу, на карте или в золоте? 👇 / Pulingiz qayerda: shkafdami, kartadami yoki oltinda?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-12_5.jpg"
+  }
+ ]
+}
