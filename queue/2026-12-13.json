@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-13_tutor.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-13_tutor_cover.jpg",
+   "caption": "Заплатили репетитору за 12 уроков — а было всего 9?! 😳\nRepetitorga 12 ta dars uchun to‘ladik — darslar esa 9 ta bo‘lgan?! 😳\n\nУ репетитора ученики, оплаты и пропуски — в блокноте, у мамы — в голове. Кто прав, не знает никто. В приложении для репетитора каждый урок отмечается, родителям видно, сколько было занятий и сколько оплачено, а оплата — через Click. Спорить больше не о чем.\nRepetitor ilovasi: har bir dars belgilanadi, ota-onaga nechta dars va qancha to‘langani ko‘rinadi.\n\nОтправь другу-репетитору, у которого всё в блокноте 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #repetitor #biznes #репетитор #ilova",
+   "first_comment": "Как вы считаете уроки у репетитора: в блокноте, в чате или в голове? 👇 / Repetitor darslarini qanday hisoblaysiz?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_teaser_week5.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-13_week5.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-13_week5_cover.jpg",
+   "caption": "Воскресенье вечер — а на неделе 5 контрольных?! 😳\nYakshanba kechqurun — haftada esa 5 ta nazorat ishi?! 😳\n\nПоследняя неделя четверти: алгебра, физика, диктант, история, английский — и ещё ёлка в пятницу. В My Week неделя раскладывается за минуту: что повторить сегодня, что завтра, и напоминание утром, чтобы ничего не забыть.\nMy Week — butun hafta bir daqiqada reja, ertalab eslatma.\n\nОтправь однокласснику, у которого тоже 5 контрольных 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #maktab #myweek #школа #ilova",
+   "first_comment": "Сколько у вас контрольных на этой неделе? Пишите цифру 👇 / Bu hafta nechta nazorat ishingiz bor?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-13_5.jpg"
+  }
+ ]
+}
