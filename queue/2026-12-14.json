@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-14_repair.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-14_repair_cover.jpg",
+   "caption": "Отдал телефон в ремонт — а «завтра» уже 5-й день?! 😳\nTelefonni ta’mirga berdim — «ertaga» esa 5-kun bo‘ldi?! 😳\n\nЗвонишь — не берут, приходишь — «деталь ещё не пришла». В приложении для сервиса по номеру заказа видно всё: принят, диагностика, ждём деталь, готов. Цену согласуешь прямо в приложении, оплатишь через Click, а когда телефон готов — придёт уведомление.\nTa’mirlash ilovasi: buyurtma holati ko‘rinib turadi, tayyor bo‘lsa — xabar keladi.\n\nОтправь другу, у которого сервис по ремонту телефонов 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #remont #biznes #ремонттелефонов #ilova",
+   "first_comment": "Сколько дней у вас чинили телефон? Пишите цифру 👇 / Telefoningiz necha kun ta’mirlangan?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_teaser_listen.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-14_listen.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-14_listen_cover.jpg",
+   "caption": "Из 30 учеников слушают только 3?! 😳\n30 ta o‘quvchidan faqat 3 tasi tinglayaptimi?! 😳\n\nПервый урок: кто спит, кто в телефоне. Учитель включает My School — класс сканирует QR-код на доске, и урок превращается в игру: вопросы на время, рейтинг класса, стараются даже задние парты. Итоги класса видят завуч и директор в своей админке.\nMy School — QR orqali dars o‘yinga aylanadi, butun sinf qatnashadi.\n\nОтправь учителю, у которого на уроке все спят 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#maktab #toshkent #ustoz #школа #ilova",
+   "first_comment": "Сколько человек в вашем классе реально слушает на уроке? 👇 / Sinfingizda darsni nechta o‘quvchi tinglaydi?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-14_5.jpg"
+  }
+ ]
+}
