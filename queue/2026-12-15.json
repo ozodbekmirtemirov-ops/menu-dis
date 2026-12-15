@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-15_kindergarten.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-15_kindergarten_cover.jpg",
+   "caption": "Мама звонит в садик — уже 5-й раз за утро?! 😳\nOna bog‘chaga qo‘ng‘iroq qilyapti — ertalabdan beri 5-marta?! 😳\n\nПоел? Поспал? Не плачет? А у воспитателя 25 детей и один телефон. В приложении для садика мама сама видит: пришёл, позавтракал, гуляет. Фото за день, посещения и оплата через Click — всё в одном месте. Такое приложение можно заказать у нас по ТЗ.\nBog‘cha ilovasi: bola keldi, ovqatlandi, o‘ynayapti — ona hammasini telefonida ko‘radi.\n\nОтправь другу, у которого частный садик 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #bogcha #садик #biznes #ilova",
+   "first_comment": "Сколько раз в день вы звоните в садик? Пишите цифру 👇 / Bog‘chaga kuniga necha marta qo‘ng‘iroq qilasiz?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_teaser_football7.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-15_football7.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-15_football7_cover.jpg",
+   "caption": "«Буду» написали 10 — а на футбол пришли 7?! 😳\n«Boraman» deb 10 kishi yozdi — futbolga esa 7 kishi keldi?! 😳\n\nОдин заболел, второй спит, третий уже час «в пути». В приложении для команды нажал «Иду» — и сразу оплатил свою долю за поле. Кто-то не может — место получает запасной. 10 из 10! Такое приложение можно заказать у нас по ТЗ.\nFutbol uchun ilova: «Boraman» bosding — maydon uchun ulushingni to‘lading. Kelolmasang — o‘rningga zaxiradagi o‘yinchi.\n\nОтправь другу, который всегда пишет «буду» — и не приходит 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #futbol #футбол #dostlar #ilova",
+   "first_comment": "Кто в вашей команде всегда «в пути»? Отметь его 👇 / Jamoangizda kim doim «yo‘lda»? Belgilang!",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-15_5.jpg"
+  }
+ ]
+}
