@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-16_deposit.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-16_deposit_cover.jpg",
+   "caption": "Съезжаю с квартиры — а залог 3 млн не отдают?! 😳\nIjaradagi uydan chiqyapman — 3 mln garovni qaytarishmayaptimi?! 😳\n\nХозяин: «Диван был целый!» Жилец: «Он таким и был!» А доказательств — ни у кого. В приложении для аренды в день заезда фотографируете диван, стены и счётчики, и обе стороны нажимают «Согласен». Аренда, свет и газ тоже записаны. Такое приложение можно заказать у нас по ТЗ.\nIjara ilovasi: kirish kunidagi rasmlar, to‘lovlar va hisoblagichlar — hammasi bitta joyda.\n\nОтправь другу, который снимает квартиру 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ijara #аренда #kvartira #ilova",
+   "first_comment": "Вам возвращали залог полностью? Да / нет 👇 / Garovni to‘liq qaytarishganmi? Ha / yo‘q",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_teaser_gap.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-16_gap.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-16_gap_cover.jpg",
+   "caption": "Мамин гап: скинулись 10 подруг — а чья очередь забирать деньги?! 😳\nOnamning gapi: 10 dugona pul yig‘di — navbat kimniki?! 😳\n\nДилноза: «Моя!» Нодира: «Нет, моя!» А Шахноза ещё не сдала. В приложении для гапа очередь видна на все месяцы вперёд, сдала через Click — у всех появляется галочка, а кто забыл — тому напоминание. Такое приложение можно заказать у нас по ТЗ.\nGap uchun ilova: navbat oldindan ma’lum, kim topshirgani ko‘rinadi, unutganga eslatma boradi.\n\nОтправь той, кто собирает деньги в вашем гапе 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #gap #dugonalar #подруги #ilova",
+   "first_comment": "Сколько человек в вашем гапе? Пишите цифру 👇 / Gapingizda necha kishi?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-16_5.jpg"
+  }
+ ]
+}
