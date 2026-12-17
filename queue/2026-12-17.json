@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_1.jpg"
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_3.jpg"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_4.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_5.jpg"
+  }
+ ]
+}
