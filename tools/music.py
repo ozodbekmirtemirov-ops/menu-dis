@@ -12,7 +12,7 @@ prog = progs[seed % len(progs)]
 f = lambda m: 440 * 2 ** ((m - 69) / 12)
 bar = beat * 4
 def env(L, a=0.01, r=0.3):
-    e = np.ones(L); A = int(a * SR); e[:A] = np.linspace(0, 1, A)
+    e = np.ones(L); A = min(L, int(a * SR)); e[:A] = np.linspace(0, 1, A)
     e *= np.exp(-np.arange(L) / (r * SR)); return e
 # pads
 for i in range(int(dur / bar) + 1):

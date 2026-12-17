@@ -14,16 +14,48 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-17_wardrobe.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-17_wardrobe_cover.jpg",
+   "caption": "Шкаф на заказ привезли — а он на 10 см больше ниши?! 😳\nBuyurtma shkafni olib kelishdi — u joyidan 10 sm katta?! 😳\n\nКлиент сказал 180, мастер записал 190 — на бумажке. Кто виноват? В приложении для мебельщика размеры, фото ниши и цвет — в заказе: клиент нажал «Утверждаю» — и только потом пилят. И видно, что со шкафом сейчас: пилят, собирают, везут. Такое приложение можно заказать у нас по ТЗ.\nMebel ustasi uchun ilova: o‘lcham, rasm va rang tasdiqlanadi — keyin kesiladi.\n\nОтправь другу, который делает мебель на заказ 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #mebel #мебельназаказ #biznes #ilova",
+   "first_comment": "А вам привозили мебель «не по размеру»? Да / нет 👇 / Sizga o‘lchami noto‘g‘ri mebel olib kelishganmi? Ha / yo‘q",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_teaser_santa.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-17_santa.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-17_santa_cover.jpg",
+   "caption": "Тайный Санта: 30 учеников — а подарков 29?! 😳\nMaxfiy Santa: 30 o‘quvchi — sovg‘a esa 29 ta?! 😳\n\nОдин забыл купить, двое вытянули одно имя, а Тимур — сам себя. В приложении для Тайного Санты каждый тайно получает одно имя и видит, что этот человек любит. Не купил — придёт напоминание. 30 из 30! Такое приложение можно заказать у нас по ТЗ.\nIlova har kimga bitta ism beradi, sovg‘ani unutganga eslatadi — hech kim sovg‘asiz qolmaydi.\n\nОтправь другу, который собирает Тайного Санту в вашем классе 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #maktab #yangiyil #тайныйсанта #ilova",
+   "first_comment": "Какой самый странный подарок вам дарили? 👇 / Sizga berilgan eng g‘alati sovg‘a qanaqa edi?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-17_6.jpg"
   },
   {
    "id": "s5",
