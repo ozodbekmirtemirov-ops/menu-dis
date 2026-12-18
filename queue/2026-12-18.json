@@ -42,6 +42,16 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_4.jpg"
   },
   {
+   "id": "t3",
+   "time": "18:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part3.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part3_cover.jpg",
+   "caption": "Часть 3",
+   "first_comment": "Что мне купить в части 4? Пишите 👇 Самая интересная идея попадёт в видео!",
+   "trial": false
+  },
+  {
    "id": "r2",
    "time": "20:10",
    "kind": "reel",
