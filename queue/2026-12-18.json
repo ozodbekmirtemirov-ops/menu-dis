@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-18_barber.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-18_barber_cover.jpg",
+   "caption": "5 клиентов не пришли — сколько потерял барбер?! 😳\n5 ta mijoz kelmadi — sartarosh qancha yo‘qotdi?! 😳\n\nА — 50 тысяч, Б — 250 тысяч, В — полмиллиона? Правильный ответ — в ролике. А за месяц набегает 10 миллионов! В приложении для барбершопа клиент записывается сам, за 2 часа получает напоминание «Придёте?», а отменённое время сразу берёт следующий из листа ожидания. Такое приложение можно заказать у нас по ТЗ.\nSartaroshxona uchun ilova: onlayn yozilish, 2 soat oldin eslatma, bo‘sh vaqtni boshqa mijoz oladi.\n\nОтправь другу-барберу, у которого клиенты не приходят 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #barbershop #барбершоп #biznes #ilova",
+   "first_comment": "Ваш ответ: А, Б или В? 👇 / Javobingiz: A, B yoki V?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_teaser_parentchat.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-18_parentchat.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-18_parentchat_cover.jpg",
+   "caption": "Родительский чат: 312 сообщений — а когда утренник?! 😳\nOta-onalar chati: 312 ta xabar — ertalik qachon?! 😳\n\nСтикеры, «спасибо», «а сколько сдавать?» — и главное потерялось. В приложении класса важное закреплено сверху: утренник 23-го в 10:00, костюм снежинки. Видно, кто прочитал, а кто не прочитал — получит напоминание. Такое приложение можно заказать у нас по ТЗ.\nSinf ilovasi: muhim xabar tepada, kim o‘qiganini ko‘rasiz, o‘qimaganga eslatma boradi.\n\nОтправь маме, у которой в чате класса 300 непрочитанных 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #maktab #yangiyil #родительскийчат #ilova",
+   "first_comment": "Сколько у вас сейчас непрочитанных в чате класса? 👇 / Sinf chatida hozir nechta o‘qilmagan xabar bor?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-18_5.jpg"
+  }
+ ]
+}
