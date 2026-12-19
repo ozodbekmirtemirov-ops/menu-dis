@@ -18,7 +18,7 @@ with sync_playwright() as p:
         os.makedirs(out,exist_ok=True); n=int(D*30)
         for k in range(n):
             t=k/30; i=pg.evaluate(f"setT({t})")
-            if i==6: continue
+            if i==int(os.environ.get("AD","6")): continue
             pg.screenshot(path=f"{out}/f{k:05d}.jpg",type="jpeg",quality=92)
             if k%150==0: print(k,n,flush=True)
     print(json.dumps(B))
