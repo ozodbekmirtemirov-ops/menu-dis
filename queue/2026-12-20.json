@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-20_oil.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-20_oil_cover.jpg",
+   "caption": "Заплатил за замену масла — а масло старое?! 😳\nMoy almashtirishga to‘ladim — moy esa eskimi?! 😳\n\nМастер говорит «поменяли», а проверить нечем — только чек на бумажке. В приложении для автосервиса каждый этап с фото: старое масло, новое, фильтр. Вся история машины в телефоне, а через 8 000 км придёт напоминание о следующей замене. Такое приложение можно заказать у нас по ТЗ.\nAvtoservis ilovasi: har bir ish rasm bilan, mashina tarixi telefonda, keyingi almashtirishga eslatma.\n\nОтправь другу, у которого автосервис 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #avtoservis #автосервис #mashina #ilova",
+   "first_comment": "Ты проверяешь, что тебе реально поменяли масло, или веришь мастеру? 🤔 / Siz tekshirasizmi?",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_3.jpg"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_4.jpg"
+  },
+  {
+   "id": "t5",
+   "time": "18:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part5.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part5_cover.jpg",
+   "caption": "Часть 5",
+   "first_comment": "Что мне купить в части 6? Пишите 👇 Самая интересная идея попадёт в видео!",
+   "trial": false
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-20_dedmoroz.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-20_dedmoroz_cover.jpg",
+   "caption": "31 декабря, 19:00: Дед Мороз один — а квартир 5?! 😳\n31-dekabr, 19:00: Qor bobo bitta — kvartiralar esa 5 ta?! 😳\n\nВсе заказали Деда Мороза «на семь вечера», а записано всё в одной тетрадке. В приложении для аниматоров каждая семья выбирает свободное время, маршрут по адресам строится сам, предоплата — через Click, а за час родителям приходит «Дед Мороз уже едет». Такое приложение можно заказать у нас по ТЗ.\nAnimatorlar uchun ilova: bo‘sh vaqt, manzillar bo‘yicha yo‘nalish, Click orqali to‘lov, ota-onaga eslatma.\n\nОтправь другу, который в декабре подрабатывает Дедом Морозом 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #yangiyil #qorbobo #дедмороз #ilova",
+   "first_comment": "Вы уже заказали Деда Мороза на Новый год? 🎅 Или он у вас свой? / Qor boboni chaqirasizmi?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-20_5.jpg"
+  }
+ ]
+}
