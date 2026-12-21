@@ -136,7 +136,7 @@ box.position.set(0,.5,1);box.scale.setScalar(.8);king.add(box);
 // ---------- DIAMOND (предоплата) ----------
 const diaM=new THREE.MeshStandardMaterial({color:0xa8ecff,metalness:.15,roughness:.05,emissive:0x2a7fa0,emissiveIntensity:.4,flatShading:true,transparent:true,opacity:.95});
 const dia=new THREE.Mesh(new THREE.OctahedronGeometry(1,0),diaM);dia.scale.set(2.6,3.4,2.6);dia.position.set(-5.5,34,5);planet.add(dia);
-const diaGlow=new THREE.Mesh(new THREE.SphereGeometry(4.6,32,24),new THREE.MeshBasicMaterial({color:0x9fe8ff,transparent:true,opacity:0}));diaGlow.position.copy(dia.position);planet.add(diaGlow);
+const diaGlow=new THREE.Mesh(new THREE.SphereGeometry(4.6,32,24),new THREE.MeshBasicMaterial({color:0x9fe8ff,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending}));diaGlow.position.copy(dia.position);diaGlow.renderOrder=-1;dia.renderOrder=2;planet.add(diaGlow);
 const cracks=new THREE.Group();{const cm=new THREE.MeshBasicMaterial({color:0x111522});
  for(let k=0;k<7;k++){const c=new THREE.Mesh(new THREE.BoxGeometry(.06,1.2+rnd()*1.4,.06),cm);c.position.set((rnd()-.5)*1.4,(rnd()-.5)*2.2,2.0);c.rotation.z=(rnd()-.5)*1.6;cracks.add(c)}}
 cracks.position.copy(dia.position);cracks.visible=false;planet.add(cracks);
