@@ -42,6 +42,16 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-22_4.jpg"
   },
   {
+   "id": "t7",
+   "time": "18:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part7.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/trillion_part7_cover.jpg",
+   "caption": "Часть 7 · Финал",
+   "first_comment": "Остался $772 млрд 😅 Что бы купили ВЫ? И нужна ли новая серия? Пишите 👇",
+   "trial": false
+  },
+  {
    "id": "r2",
    "time": "20:10",
    "kind": "reel",
