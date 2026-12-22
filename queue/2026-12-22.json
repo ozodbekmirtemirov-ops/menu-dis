@@ -14,16 +14,42 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-22_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-22_remont.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-22_remont_cover.jpg",
+   "caption": "Ремонт: обещали 2 недели — а идёт уже 3-й месяц?! 😳\nTa’mir: 2 hafta deyishgan edi — 3-oy ketyaptimi?! 😳\n\n«Плитка не приехала», «мастер заболел», «завтра точно» — а 45 млн уже отданы, и непонятно, за что. В приложении для ремонтной бригады каждый этап с фото и сроком, а оплата по этапам через Click: сделали — заплатил. Такое приложение можно заказать у нас по ТЗ.\nTa’mir brigadasi uchun ilova: har bosqich rasm va muddat bilan, to‘lov bosqichma-bosqich Click orqali.\n\nОтправь другу, у которого ремонт «почти закончили» 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #remont #ремонт #biznes #ilova",
+   "first_comment": "А у вас ремонт сколько «почти заканчивали»? 😅 / Sizda ta’mir qancha cho‘zilgan?",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-22_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-22_teaser_year.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-22_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-22_year.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-22_year_cover.jpg",
+   "caption": "2026-й заканчивается — ты стал богаче или беднее?! 😳\n2026-yil tugayapti — boyidingmi yoki kambag‘allashdingmi?! 😳\n\nДоллары в шкафу, мамино золото, карта Humo, машина — в голове каждый раз выходит другая цифра. В My Capital всё на одном экране: январь и декабрь рядом, видно, что выросло, а что подешевело.\nMy Capital: yanvar va dekabr yonma-yon — nima o‘sdi, nima arzonladi, darhol ko‘rinadi.\n\nОтправь другу, который каждый год обещает: «С нового года начну копить» 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #yangiyil #деньги #moliya #ilova",
+   "first_comment": "А ты за 2026-й стал богаче? ▲ или ▼ — пиши в комментариях 👇 / Siz bu yil boyidingizmi?",
+   "trial": false
   },
   {
    "id": "s6",
