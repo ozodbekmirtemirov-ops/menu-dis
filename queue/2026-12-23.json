@@ -14,6 +14,16 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-23_doctor.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-23_doctor_cover.jpg",
+   "caption": "Запись к врачу на 15:00 — а принял в 16:30?! 😳\nShifokorga 15:00 ga yozildim — qabul esa 16:30 da?! 😳\n\nВ коридоре ещё 8 человек, и у всех «на 15:00». Отпросился с работы на час — просидел полтора. В приложении для клиники живая очередь: «перед вами 2, ваше время 15:40», и напоминание, когда пора выходить. Такое можно заказать у нас по ТЗ.\nKlinika uchun ilovada jonli navbat: kelish vaqtingizni oldindan bilasiz.\n\nОтправь другу, который полдня сидит в очереди к врачу 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #klinika #очередь #приложение",
+   "first_comment": "А вы сколько ждали у врача в последний раз? 30 минут, час или больше? 👇 / Siz qancha kutgansiz?",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "15:10",
    "kind": "story",
@@ -30,10 +40,32 @@
    "trial": false
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_teaser_korp.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-23_korp.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-23_korp_cover.jpg",
+   "caption": "Корпоратив: скинулись 20 — а пришли 35?! 😳\nKorporativ: 20 kishi pul yig‘di — 35 kishi keldi?! 😳\n\nПлов на 20, стульев 20, а в зале 35. Кто эти 15? В приложении для праздника список: кто оплатил через Click, тот и в зале. 20 из 20. Такое можно заказать у нас по ТЗ.\nKim to‘lagan bo‘lsa — o‘sha ro‘yxatda.\n\nОтправь в чат офиса, где это случилось 👇\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #korporativ #ilova #новыйгод #корпоратив",
+   "first_comment": "А у вас на корпоративе сколько пришло лишних? 0, 5 или 15+? 👇 / Sizda nechta ortiqcha keldi?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_6.jpg"
   },
   {
    "id": "s5",
