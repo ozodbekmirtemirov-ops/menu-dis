@@ -2,6 +2,24 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_1.jpg"
+  },
+  {
+   "id": "s3",
+   "time": "15:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_3.jpg"
+  },
+  {
    "id": "k20",
    "time": "16:10",
    "kind": "reel",
@@ -10,6 +28,18 @@
    "caption": "21 000 просмотров за месяц — а в начале было 20?! 😳\n21 000 ko‘rish bir oyda — boshida esa 20 ta edi?! 😳\n\nМесяц назад наши рилсы смотрели мама, папа и пара друзей. Потом вы начали пересылать — барбер, Тайный Санта, офис… Спасибо каждому, кто досмотрел и отправил другу ❤\nRahmat har biringizga! Keyingi maqsad — 50 000.\n\nОтправь этот рилс другу — дойдём до 50 000 вместе 👇\nПодпишись, чтобы не пропустить новые разборы.\n\nПришлите ТЗ — сделаем.\nIlova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ilova #biznes #рилс #спасибо",
    "first_comment": "Какой наш рилс вам понравился больше всего? 👇 / Qaysi rilsimiz yoqdi?",
    "trial": false
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_4.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-23_5.jpg"
   }
  ]
 }
