@@ -14,16 +14,42 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-24_1.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-24_himchistka.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-24_himchistka_cover.jpg",
+   "trial": false,
+   "caption": "Сдал в химчистку 10 рубашек — а вернули 9?! 😳\nKimyoviy tozalashga 10 ta ko‘ylak berdim — 9 tasini qaytarishdi?! 😳\n\nВ квитанции «рубашки — 10»: ни фото, ни цвета. Где десятая — не докажешь. В приложении для химчистки каждая вещь с фото и QR-биркой: принято, чистится, готово. Десятая нашлась по бирке за минуту.\nHar bir kiyim — rasm va QR-yorliq bilan: hech narsa yo‘qolmaydi.\n\nОтправь другу, у которого химчистка 👔\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #biznes #химчистка #ilova #ташкент",
+   "first_comment": "А у вас химчистка что-нибудь теряла? Пишите: да / нет 👇"
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-24_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-24_teaser_sadik.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-24_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-24_sadik.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-24_sadik_cover.jpg",
+   "trial": false,
+   "caption": "Ёлка в садике: детей 25 — а подарков 19?! 😳\nBog‘chada archa bayrami: bolalar 25 ta — sovg‘alar esa 19 ta?! 😳\n\nСдавали наличными в конверт — кто сдал, никто не помнит, а шестерым не хватило. В приложении группы: оплатил через Click — подарок с именем ребёнка. 25 из 25.\nClick orqali to‘ladingiz — sovg‘a farzandingiz ismi bilan. 25 tadan 25 ta!\n\nОтправь в чат садика, где это случилось 🎄\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #bogcha #садик #ilova #новыйгод",
+   "first_comment": "А в вашем садике подарков хватило всем? 🎁 Да / нет 👇"
   },
   {
    "id": "s6",
