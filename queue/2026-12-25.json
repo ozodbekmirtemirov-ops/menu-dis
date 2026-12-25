@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_2.jpg"
+  },
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_1.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_granny_call.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_granny_call_cover.jpg",
+   "trial": false,
+   "caption": "Каждый вечер бабушка ждала у окна… 👵📱\nHar kuni kechqurun buvijon deraza oldida kutardi… 👵📱\n\nВнук в Москве, а кнопки в телефоне мелкие. Я сделал бабушке Мунире приложение: одна большая кнопка и фото внука. Она нажала — и он ответил через секунду. А потом признался: тоже ждал, думал, бабушка не умеет видео.\nBitta katta tugma — va nevarasi bir soniyada javob berdi.\n\nОтправь тому, кто давно не звонил бабушке ❤\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #buvijon #бабушка #ilova #ташкент",
+   "first_comment": "А вы когда последний раз звонили бабушке? Сегодня / на этой неделе / давно 👇"
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_teaser_in_phone.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_in_phone.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_in_phone_cover.jpg",
+   "trial": false,
+   "caption": "Я проснулся ВНУТРИ своего телефона 😳📱\nTelefonimning ICHIDA uyg‘onib qoldim 😳📱\n\nТам все приложения живут в одной квартире: Будильник спит, Заметки рыдают под горой списков «подарки, хлеб, гости». А My Week за минуту раскладывает всё по дням до 31-го. Проснулся — на экране: «31 дек, 18:00 — купить хлеб».\nMy Week hammasini kunlarga taqsimlaydi — Yangi yilgacha hech narsa unutilmaydi.\n\nОтправь другу, у которого в заметках 300 списков 📝\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #yangiyil #новыйгод #ilova #ташкент",
+   "first_comment": "Сколько списков у вас в заметках перед Новым годом? 1–5 / 10+ / не считал 😅"
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_5.jpg"
+  }
+ ]
+}
