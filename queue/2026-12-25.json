@@ -15,7 +15,7 @@
   },
   {
    "id": "r1",
-   "time": "12:40",
+   "time": "16:10",
    "kind": "reel",
    "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_granny_call.mp4",
    "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_granny_call_cover.jpg",
@@ -40,6 +40,16 @@
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-25_4.jpg"
+  },
+  {
+   "id": "r3",
+   "time": "18:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_football.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-25_football_cover.jpg",
+   "trial": false,
+   "caption": "Все написали «Буду!»… а на поле пусто ⚽\nHamma «Boraman!» dedi… maydon esa bo‘m-bo‘sh ⚽\n\nОдин испугался дождя, второй проспал, третий спросил: «А это сегодня?» 😅 А потом одна кнопка напомнила всем, и состав собрался. ГОЛ!\nBitta tugma hammaga eslatdi — jamoa yig‘ildi!\n\nОтправь тому самому другу, который всегда «проспал» 👇\nПришлите ТЗ — сделаем. / TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #futbol #футбол #exclusiveapps",
+   "first_comment": "Кто в вашей команде всегда пропадает перед игрой? Отметь его 👇"
   },
   {
    "id": "r2",
