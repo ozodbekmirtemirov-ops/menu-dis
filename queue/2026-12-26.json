@@ -14,10 +14,26 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-26_2.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-26_mandarin.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-26_mandarin_cover.jpg",
+   "caption": "Кто съел все мандарины? Начинаю расследование 🍊🕵️\nHamma mandarinlarni kim yeb qo‘ydi? Tergov boshlandi 🍊🕵️\n\nВчера было 3 кило, сегодня — пустая ваза. Папа: «я только одну», сестра: «одну», бабушка: «одну!». А камера в 02:14 показала… меня 😅 Теперь в My Week: 30 декабря — купить мандарины и спрятать.\nOilada hamma «faqat bittasini» yedi — aybdor esa kutilmagan odam chiqdi 😅\n\nОтправь в семейный чат — пусть признаются 🍊\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #oila #мандарины #новыйгод",
+   "first_comment": "А у вас кто главный подозреваемый? Папа / сестра / бабушка / «я только одну» 😅 👇",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-26_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-26_teaser_teacher_gift.mp4"
   },
   {
    "id": "s4",
