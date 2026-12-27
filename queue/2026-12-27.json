@@ -14,16 +14,42 @@
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-27_2.jpg"
   },
   {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-27_yolka.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-27_yolka_cover.jpg",
+   "caption": "Три часа ночи. И тут… ёлка заговорила 🎄\nTungi soat uch. Va birdan… archa gapirib qoldi 🎄\n\nСтоит с 1 декабря без единой игрушки, а я всё «завтра, завтра». Игрушки тем временем плачут в коробке на балконе 😅 В My Week поставил: сегодня в 19:00 наряжаем всей семьёй, напоминание пришло всем. Сработало!\nArcha 1-dekabrdan beri bezatilmagan edi — My Week bilan bugun butun oila bezatdi!\n\nОтправь тому, у кого ёлка до сих пор голая 🎄\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #yangiyil #новыйгод #ёлка",
+   "first_comment": "А у вас ёлка уже наряжена? 🎄 Да / ещё голая / мы без ёлки 😅 👇",
+   "trial": false
+  },
+  {
    "id": "s3",
    "time": "16:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-27_3.jpg"
   },
   {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-27_teaser_granny_door.mp4"
+  },
+  {
    "id": "s4",
    "time": "18:10",
    "kind": "story",
    "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-27_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-27_granny_door.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-27_granny_door_cover.jpg",
+   "caption": "Кто встретит бабушку 31-го? Весь семейный чат молчит… 👵\n31-dekabr kuni buvijonni kim kutib oladi? Oilaviy chat jim… 👵\n\nДядя «на работе», у тёти «холодец», брат поставил лайк. А бабушка ждать не стала: «Я сама приехала. Стою у двери» 😅\nИдея приложения для семьи: каждое дело с именем и временем — встретить, холодец, стол, хлеб. Видно, кто что взял, и никто не молчит.\nHar bir ish ism bilan: kim nima qiladi — hammaga ko‘rinadi.\n\nОтправь в семейный чат, где все молчат 👇\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #oila #семья #новыйгод",
+   "first_comment": "А в вашем чате кто всегда молчит? Дядя / тётя / брат / «поставил лайк» 😅 👇",
+   "trial": false
   },
   {
    "id": "s6",
