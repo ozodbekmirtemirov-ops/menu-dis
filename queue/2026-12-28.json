@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_1.jpg"
+  },
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_2.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-28_taxi2050.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-28_taxi2050_cover.jpg",
+   "caption": "Ташкент, 2050 год. А такси 31-го всё равно не найти 🚖\nToshkent, 2050-yil. 31-dekabrda taksi baribir topilmaydi 🚖\n\nЛетающее такси: «поиск машины — 40 минут, цена ×3». Семья за столом, до Нового года 10 минут… И тут дедушкин Дамас 2026 года решил, что тоже умеет летать 😅\nBobomning Damasi hammadan tez yetkazdi!\n\nОтправь другу, который 31-го всегда ищет такси 🚖\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #2050 #yangiyil #такси",
+   "first_comment": "А вы 31-го как добираетесь? 🚖 Такси / пешком / дедушкин Дамас 😅 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_teaser_mayo.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-28_mayo.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-28_mayo_cover.jpg",
+   "caption": "Мама попросила купить майонез. И все… купили 🫙\nOnam «mayonez olinglar» dedi. Hamma… olib keldi 🫙\n\nПапа — банку, брат — две, я — ещё одну, дядя — ведро. А хлеба нет ни у кого. Но у мамы был свой план: «Хлеб я купила сама. Майонез — проверка, кто читает чат» 😅\nИдея приложения: общий список покупок — взял, отметил, и видно всем.\nUmumiy xaridlar ro‘yxati: oldingmi — belgila, hammaga ko‘rinadi.\n\nОтправь в семейный чат перед походом в магазин 👇\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #oila #семья #новыйгод",
+   "first_comment": "А у вас кто всегда покупает лишнее? 😅 Папа / брат / дядя с ведром 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-28_5.jpg"
+  }
+ ]
+}
