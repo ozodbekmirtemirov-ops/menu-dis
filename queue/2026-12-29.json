@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_1.jpg"
+  },
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_2.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-29_grandpa_taxi.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-29_grandpa_taxi_cover.jpg",
+   "caption": "Дедушка 70 лет впервые сам вызвал такси 👴🚕\nBobom 70 yoshda birinchi marta o‘zi taksi chaqirdi 👴🚕\n\n«В приложениях кнопок много — пойду пешком». А у внучки утренник через 20 минут! Я сделал дедушке экран с одной кнопкой: «К внукам». Успели. Но в зале дедушки нет… выходит Дед Мороз и подмигивает мне 😅\nBitta tugma — «Nevaralarga». Bobom esa… Qor bobo bo‘lib chiqdi!\n\nОтправь тому, чей дедушка — лучший Дед Мороз 🎅\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #bobojon #дедушка #yangiyil",
+   "first_comment": "А ваш дедушка дружит с телефоном? 👴 Сам звонит / только по видео / «внучек, нажми ты» 👇",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_teaser_battery.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-29_battery.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-29_battery_cover.jpg",
+   "caption": "23:58. Батарея 1%. И тут она заговорила 🔋\n23:58. Batareya 1%. Va birdan u gapirib qoldi 🔋\n\n«Хватит на один звонок. Выбирай!» Друзья, чат класса, мама… Я позвонил бабушке. А когда положил трубку, батарея призналась: «Вообще-то я 100%. Просто хотела, чтобы ты ей позвонил» ❤\nBatareya 1% emas edi — u shunchaki buvijonga qo‘ng‘iroq qilishingni xohladi.\n\nОтправь другу, у которого телефон всегда на 1% 🔋\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n\n#toshkent #ташкент #yangiyil #новыйгод #buvijon",
+   "first_comment": "У вас 1% — кому позвоните первым? 🔋 Маме / бабушке / другу 👇",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-29_5.jpg"
+  }
+ ]
+}
