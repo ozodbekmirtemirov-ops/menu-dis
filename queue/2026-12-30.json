@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "s1",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_1.jpg",
+   "time": "09:30"
+  },
+  {
+   "id": "s2",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_2.jpg",
+   "time": "09:30"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-30_robot_ded.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-30_robot_ded_cover.jpg",
+   "caption": "Ташкент, 2050. Робот Дед Мороз перепутал все подарки 🤖🎁\nToshkent, 2050. Robot Qor bobo hamma sovg‘alarni adashtirib yubordi 🤖🎁\n\nМне — вязаные носки, бабушке — игровой шлем. Оказалось, робот развозит по списку, написанному от руки ещё в 2026-м… мной 😅 А бабушка уже третий час гуляет в шлеме по Самарканду.\nRo‘yxatlar — faqat ilovada: My Week hammasini eslab qoladi.\n\nОтправь другу, который до сих пор пишет списки на бумажке.\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #2050 #yangiyil #новыйгод",
+   "first_comment": "А вы список подарков пишете на бумажке или в телефоне? 📝📱",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_3.jpg",
+   "time": "16:10"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_teaser_uborka.mp4"
+  },
+  {
+   "id": "s4",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_4.jpg",
+   "time": "18:10"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-30_uborka.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-30_uborka_cover.jpg",
+   "caption": "Мама: «Завтра генеральная уборка!» А в чате — тишина 🧹\nOnam: «Ertaga katta tozalik!» Chatda esa — jimjitlik 🧹\n\nБрат «на смене», сестра «на маникюре», папа «в гараже». Тогда мама написала ещё одно сообщение — и через 10 минут дома были все 😅 Какое? Досмотри до конца.\nOnamning bitta xabari — 10 daqiqada hamma uyda!\n\nОтправь в семейный чат, где все вдруг заняты.\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #oila #уборка #yangiyil",
+   "first_comment": "Кто у вас первым «вдруг занят», когда уборка? 😅 Брат, сестра или папа?",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_6.jpg",
+   "time": "20:10"
+  },
+  {
+   "id": "s5",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-30_5.jpg",
+   "time": "21:30"
+  }
+ ]
+}
