@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "s1",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_1.jpg",
+   "time": "09:30"
+  },
+  {
+   "id": "s2",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_2.jpg",
+   "time": "09:30"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-31_neighbor.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-31_neighbor_cover.jpg",
+   "caption": "31 декабря. Бабушка-соседка накрыла стол на восьмерых… а сидит одна 🏠\n31-dekabr. Qo‘shni buvijon 8 kishilik dasturxon yozdi… lekin yolg‘iz o‘tiribdi 🏠\n\nВнуки далеко, а стол — «по привычке». Я написал одно сообщение в чат нашего подъезда. Через 10 минут в дверь позвонили… и ещё раз… и ещё 😅\nBitta xabar — va butun podyezd buvijonnikida!\n\nОтправь в чат своего подъезда.\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #yangiyil #новыйгод #qoshnilar",
+   "first_comment": "А вы знаете, кто живёт у вас за стенкой? 🏠 Да / Только здороваемся / Нет",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_3.jpg",
+   "time": "16:10"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_teaser_pult.mp4"
+  },
+  {
+   "id": "s4",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_4.jpg",
+   "time": "18:10"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-31_pult.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2026-12-31_pult_cover.jpg",
+   "caption": "23:55. До курантов 5 минут. Пульт пропал 📺🕵️\n23:55. Kurantlarga 5 daqiqa. Pult yo‘qoldi 📺🕵️\n\nБрат «не брал», кот спит на диване, бабушка «только протирала». Папа кричит, мама считает секунды. Кто же украл пульт? Ответ — в последней секунде 😅\nPultni kim olgan? Javob — eng oxirida!\n\nОтправь в семейный чат, где пульт вечно пропадает.\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #oila #yangiyil #новыйгод",
+   "first_comment": "Где у вас чаще всего находится пульт? 😅 Диван / Холодильник / У папы в кармане",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_6.jpg",
+   "time": "20:10"
+  },
+  {
+   "id": "s5",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2026-12-31_5.jpg",
+   "time": "21:30"
+  }
+ ]
+}
