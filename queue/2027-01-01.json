@@ -1,0 +1,67 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "s1",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_1.jpg"
+  },
+  {
+   "id": "s2",
+   "time": "09:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_2.jpg"
+  },
+  {
+   "id": "r1",
+   "time": "12:40",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2027-01-01_survivor.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2027-01-01_survivor_cover.jpg",
+   "caption": "1 января, 10:00. Дома все спят. Я — последний выживший 🧟‍♂️🍽\n1-yanvar, soat 10:00. Uyda hamma uxlayapti. Men — oxirgi tirik qolgan 🧟‍♂️🍽\n\nПосуда до потолка, оливье на три дня и ни одной лепёшки. Иду на миссию за хлебом… а в конце выясняется, кто тут на самом деле спал 😅\nOxirida kim haqiqatan uxlaganini bilib olasiz!\n\nОтправь тому, кто 1 января всегда моет посуду.\n\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #yangiyil #новыйгод #1января",
+   "first_comment": "А у вас кто 1 января моет посуду? 🍽 Я / Кто встал первым / Посуда ждёт до 2-го",
+   "trial": false
+  },
+  {
+   "id": "s3",
+   "time": "16:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_3.jpg"
+  },
+  {
+   "id": "s7",
+   "time": "17:10",
+   "kind": "story",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_teaser_money.mp4"
+  },
+  {
+   "id": "s4",
+   "time": "18:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_4.jpg"
+  },
+  {
+   "id": "r2",
+   "time": "20:10",
+   "kind": "reel",
+   "video_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2027-01-01_papa_money.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/reels/2027-01-01_papa_money_cover.jpg",
+   "caption": "Папа: «Кто потратил все деньги в декабре?!» И вся семья смотрит на меня 💸\nDadam: «Dekabrda hamma pulni kim sarfladi?!» Butun oila menga qarayapti 💸\n\nБрат — такси, сестра — подарки, я — мандарины. Но My Capital показал главную трату месяца… и это был сам папа 😅 А дальше — лучший момент праздников ❤\nMy Capital dekabrning eng katta xarajatini ko‘rsatdi — bu dadamning o‘zi edi!\n\nОтправь в семейный чат, где всегда ищут, куда ушли деньги.\n\nПришлите ТЗ — сделаем. / Ilova kerakmi? TZ yuboring — qilib beramiz.\n📞 +998 90 970 06 03\n#toshkent #ташкент #oila #семья #mycapital",
+   "first_comment": "На что в вашей семье уходит больше всего в декабре? 💸 Подарки / Стол / Такси / Папины сюрпризы",
+   "trial": false
+  },
+  {
+   "id": "s6",
+   "time": "20:10",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_6.jpg"
+  },
+  {
+   "id": "s5",
+   "time": "21:30",
+   "kind": "story",
+   "image_url": "https://raw.githubusercontent.com/ozodbekmirtemirov-ops/menu-dis/media/stories/2027-01-01_5.jpg"
+  }
+ ]
+}

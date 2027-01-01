@@ -24,7 +24,7 @@ def s1(plan):  # счётчик
     d = ImageDraw.Draw(c); x0, x1, y = 140, 940, 600
     d.rounded_rectangle([x0, y, x1, y + 44], 22, fill=(50, 50, 70))
     d.rounded_rectangle([x0, y, x0 + max(44, (x1 - x0) * N / 1000), y + 44], 22, fill=PUR)
-    txt(c, ["Цель — 1000 до 31 декабря"], 700, 42, (190, 190, 205), "SemiBold")
+    txt(c, ["Цель — 1000 подписчиков"], 700, 42, (190, 190, 205), "SemiBold")
     paste_c(c, character("happy", "wave"), W / 2, 1110, 0.62)
     paste_c(c, pill(["Подпишись —", f"ты будешь {N + 1}-м"], F("Bold", 54), (20, 20, 24), (255, 255, 255, 255), colors=[(20, 20, 24), PUR]), W / 2, 1480)
     return c
